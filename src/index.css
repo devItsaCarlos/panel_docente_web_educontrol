@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  /* Definición de los colores institucionales del TEBAEV */
+  --color-tebaev-maroon: #800000;
+  --color-tebaev-gold: #B8860B;
+}
